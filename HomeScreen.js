@@ -4,8 +4,8 @@ import { View, Text, StyleSheet } from 'react-native';
 export default function HomeScreen() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Bienvenido a la Cafetería</Text>
-      <Text style={styles.subtitle}>Gestioná tus pedidos fácilmente.</Text>
+      <Text style={styles.title}>Bienvenido</Text>
+      <Text style={styles.subtitle}>Gestioná tu trabajo fácilmente.</Text>
     </View>
   );
 }

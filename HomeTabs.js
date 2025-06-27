@@ -3,6 +3,7 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import HomeScreen from './HomeScreen';
 import MisPedidosScreen from './MisPedidos.js';
 import EncargarPedidoScreen from './EncargarPedidos.js';
+import TareasStack from './navigation/TareasStack.js'; // Asegurate de que la ruta esté correcta
 import { Ionicons } from '@expo/vector-icons';
 
 const Tab = createBottomTabNavigator();
@@ -30,6 +31,7 @@ export default function HomeTabs() {
           if (route.name === 'Home') iconName = 'home';
           else if (route.name === 'Mis Pedidos') iconName = 'clipboard';
           else if (route.name === 'Encargar Pedido') iconName = 'add-circle';
+          else if (route.name === 'Tareas') iconName = 'list';
 
           return <Ionicons name={iconName} size={size} color={color} />;
         },
@@ -38,6 +40,7 @@ export default function HomeTabs() {
       <Tab.Screen name="Home" component={HomeScreen} />
       <Tab.Screen name="Mis Pedidos" component={MisPedidosScreen} />
       <Tab.Screen name="Encargar Pedido" component={EncargarPedidoScreen} />
+      <Tab.Screen name="Tareas" component={TareasStack} />
     </Tab.Navigator>
   );
 }

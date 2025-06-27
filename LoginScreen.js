@@ -11,7 +11,7 @@ export default function LoginScreen({ onLogin }) {
       behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
       style={styles.container}
     >
-      <Title style={styles.title}>Cafetería App</Title>
+      <Title style={styles.title}>Tareas App</Title>
       <TextInput
         label="Usuario"
         value={user}
